@@ -1,0 +1,9 @@
+{
+  "name": "mindar-worker",
+  "version": "1.0.0",
+  "description": "Worker to compile mind target files",
+  "main": "compiler.js",
+  "dependencies": {
+    "mind-ar": "^1.2.5"
+  }
+}
